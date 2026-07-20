@@ -1,0 +1,11 @@
+rasterio
+numpy
+scikit-learn
+scipy
+psycopg2-binary
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+requests

@@ -1,0 +1,7 @@
+*.tif
+*.tiff
+__pycache__/
+*.pyc
+.env
+.DS_Store
+venv/
